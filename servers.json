@@ -1,0 +1,37 @@
+[
+    {
+        "online": "1188",
+        "maxonline": "1300",
+        "color": "FF0000",
+        "x2": "true",
+        "key": "1424",
+        "name": "OUTLAW RP",
+        "firstname": "OUTLAW ",
+        "secondname": "RP",
+        "url": "moscow.blackrussia.online",
+        "ip": "188.127.241.74",
+        "port": "1947"
+
+    },
+    {
+        "online": "4",
+        "maxonline": "1300",
+        "color": "FFFAFA",
+        "x2": "true",
+        "key": "1424",
+        "name": "OUTLAW RP",
+        "firstname": "OUTLAW RP",
+        "secondname": "RP",
+        "url": "blue.blackrussia.online",
+        "ip": "188.127.241.74",
+        "port": "1947"
+
+    }
+
+
+    
+
+
+    
+]
+]
