@@ -1,12 +1,15 @@
-[
-  {
-    "name": "launcher.bpc",
-    "path": "/files/launcher.bpc",
-    "size": 1007962,
-    "hash": "a84cef6b19fea15df5f8a978084dbf23",
-    "url":  "https://githubusercontent.com"
+{
+  "android_version": 1635,
+  "files": [
+    {
+      "crc_xxhashct": 396441366,
+      "filesize": 1007962,
+      "link": "files_38220_1b040855_1797253997181",
+      "path": "launcher.bpc",
+      "rule_file": "loader.video"
+    }
+  ]
+}
 
-  }
-]
 
 
